@@ -1,0 +1,6 @@
+{
+  "name": "Shine Dental Clinic",
+  "description": "Patient website concept for Shine Dental Clinic featuring clinic location, contact details, treatments, and appointment scheduling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
